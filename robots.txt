@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rakshit-singh1.github.io/file-converter/sitemap.xml
